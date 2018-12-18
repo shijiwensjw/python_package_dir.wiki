@@ -12,5 +12,9 @@
 `import sys`<br>
 `sys.path.append('../')`<br>
 `import mtest` <br>
+但要注意这种方法的终端运行路径，因为`sys.path`中加的路径是相对路径`'../'`,这个将入进的path受终端路径影响，此时必须`cd`到`sub1`目录下运行。<br>
+> test2
+> run mtest
+
 
 
