@@ -5,13 +5,12 @@
 ## 2、导入当前子目录模块 <br>
 `import sub2.test2` 子目录名加模块文件名即可<br>
 ## 3、导入上级目录/同级子目录中文件 <br>
-`import sys <br>
-sys.path.append('../')` <br>
+`import sys` <br>
+`sys.path.append('../')` <br>
 例如：
 ### 导入上级目录<br>
-`import sys   
-sys.path.append('../')    
-import mtest    
-`
+`import sys`<br>
+`sys.path.append('../')`<br>
+`import mtest` <br>
 
 
