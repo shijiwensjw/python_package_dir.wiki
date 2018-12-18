@@ -17,12 +17,14 @@
 > steven@:~/Test/python_package_dir/mypackage/sub1$python test1.py <br>
 > test2 <br>
 > run mtest <br>
+
 否则，在上一级中运行的话，就会报错：<br>
+
 > steven@:~/Test/python_package_dir/mypackage$python sub1/test1.py <br>
-> Traceback (most recent call last):<br>
->   File "sub1/test1.py", line 6, in <module><br>
+> Traceback (most recent call last):  <br>
+>   File "sub1/test1.py", line 6, in <module>  <br>
 >     import mtest<br>
-> ImportError: No module named 'mtest'<br>
+> ImportError: No module named 'mtest'  <br>
 
 
 
