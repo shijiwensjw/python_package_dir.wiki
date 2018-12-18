@@ -10,7 +10,6 @@ sys.path.append('../')` <br>
 例如：
 ### 导入上级目录<br>
 `import sys   
-# 上级目录文件    
 sys.path.append('../')    
 import mtest    
 `
