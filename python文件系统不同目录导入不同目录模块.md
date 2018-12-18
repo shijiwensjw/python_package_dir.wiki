@@ -1,3 +1,5 @@
+
+***
 参考链接：[python 引用其他目录的文件](https://blog.csdn.net/u012869752/article/details/71192859) <br>
 # 方法一：
 ## 1、引用当前同目录文件 <br>
@@ -27,10 +29,7 @@
 > ImportError: No module named 'mtest'  <br>
 
 `sys.path`输出为：<br>
-> ['/home/steven/Test/python_package_dir/mypackage/sub1', '/home/steven/Project/server_pad/ViennaCL/code/clCaffe/python', '/opt/movidius/caffe/python', '/home/steven/Project/VP/video_prediction', '/home/steven/Project/VP/visual_mpc', '/home/steven/Test/python_package_dir/mypackage/sub1/~/Project/iQA/nima/image-quality-assessment', '/usr/lib/python35.zip', '/usr/lib/python3.5', '/usr/lib/python3.5/plat-x86_64-linux-gnu', '/usr/lib/python3.5/lib-dynload', '/home/steven/.local/lib/python3.5/site-packages', '/usr/local/lib/python3.5/dist-packages', '/usr/local/lib/python3.5/dist-packages/lockfile-0.12.2-py3.5.egg', '/usr/local/lib/python3.5/dist-packages/cffi-1.11.5-py3.5-linux-x86_64.egg', '/usr/local/lib/python3.5/dist-packages/Cython-0.29-py3.5-linux-x86_64.egg', '/usr/local/lib/python3.5/dist-packages/glfw-1.7.0-py3.5.egg', '/usr/local/lib/python3.5/dist-packages/pycparser-2.19-py3.5.egg', '/usr/local/lib/python3.5/dist-packages/PyOpenGL-3.1.3b2-py3.5.egg', '/home/steven/mujoco-py', '/usr/lib/python3/dist-packages', **'../'**]
+> ['/home/steven/Test/python_package_dir/mypackage/sub1', '/home/steven/Project/server_pad/ViennaCL/code/clCaffe/python', '/opt/movidius/caffe/python', '/home/steven/Project/VP/video_prediction', '/home/steven/Project/VP/visual_mpc', '/home/steven/Test/python_package_dir/mypackage/sub1/~/Project/iQA/nima/image-quality-assessment', '/usr/lib/python35.zip', '/usr/lib/python3.5', '/usr/lib/python3.5/plat-x86_64-linux-gnu', '/usr/lib/python3.5/lib-dynload', '/home/steven/.local/lib/python3.5/site-packages', '/usr/local/lib/python3.5/dist-packages', '/usr/local/lib/python3.5/dist-packages/lockfile-0.12.2-py3.5.egg', '/usr/local/lib/python3.5/dist-packages/cffi-1.11.5-py3.5-linux-x86_64.egg', '/usr/local/lib/python3.5/dist-packages/Cython-0.29-py3.5-linux-x86_64.egg', '/usr/local/lib/python3.5/dist-packages/glfw-1.7.0-py3.5.egg', '/usr/local/lib/python3.5/dist-packages/pycparser-2.19-py3.5.egg', '/usr/local/lib/python3.5/dist-packages/PyOpenGL-3.1.3b2-py3.5.egg', '/home/steven/mujoco-py', '/usr/lib/python3/dist-packages',**'../'**] 
 
-
-
-
-
-
+<br>
+可见最后`sys.path`加入的是相对路径<br>
